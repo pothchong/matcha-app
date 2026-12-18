@@ -1,0 +1,30 @@
+{
+ "name": "บัญชีร้านมัจฉะ",
+ "short_name": "ร้านมัจฉะ",
+ "description": "บันทึกยอดขาย รายจ่าย และกำไรของร้านชามัจฉะ",
+ "lang": "th",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#2b5117",
+ "theme_color": "#2b5117",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
